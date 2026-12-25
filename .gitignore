@@ -1,0 +1,10 @@
+build/
+cmake-build-*/
+data/
+games/
+*.o
+*.a
+*.so
+*.ppm
+*.png
+.DS_Store
